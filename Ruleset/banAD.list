@@ -1,0 +1,11 @@
+  # TVB 广告主机：精确匹配，避免连带其他子域
+  - DOMAIN,ads.tvb.com,REJECT
+
+  # Google 视频 / 应用广告请求
+  - DOMAIN,pubads.g.doubleclick.net,REJECT
+  - DOMAIN,googleads.g.doubleclick.net,REJECT
+
+  # 可选扩展：默认关闭
+  # 基础版播放正常，且日志出现这些主机时，再逐条尝试
+  # - DOMAIN,securepubads.g.doubleclick.net,REJECT
+  # - DOMAIN,pagead2.googlesyndication.com,REJECT
